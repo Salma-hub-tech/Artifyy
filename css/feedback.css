@@ -1,0 +1,210 @@
+:root {
+    --primary: #1F3C88;
+    --accent: #D89A02;
+    --light-blue: #5DADE2;
+    --white: #ffffff;
+    --text-dark: #2C3E50;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    /* Darker overlay for better text contrast */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../image/image.webp');
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--white);
+}
+
+/* --- Navbar (Consistent with Artify Brand) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary);
+    padding: 12px 8%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { width: 70px; height: auto; }
+
+.navbar ul { display: flex; gap: 15px; list-style: none; }
+
+.nav-button {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.nav-button:hover { background: rgba(255,255,255,0.15); }
+
+/* --- Header Section --- */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    text-align: center;
+    margin: 60px 0 10px;
+}
+
+h1 + p {
+    text-align: center;
+    margin-bottom: 40px;
+    opacity: 0.9;
+    font-size: 1.1rem;
+}
+
+/* --- Feedback Card --- */
+.main-content {
+    max-width: 650px;
+    margin: 0 auto 80px;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+form {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: var(--text-dark);
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+/* --- Satisfaction Scale (Horizontal & Interactive) --- */
+.satisfaction {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 equal columns */
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.satisfaction label {
+    display: flex;
+    flex-direction: column; /* Icon on top, text on bottom */
+    align-items: center;
+    text-align: center;
+    padding: 15px 5px;
+    background: #f8fbff;
+    border: 2px solid #eef2f7;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    transition: var(--transition);
+    cursor: pointer;
+    margin: 0; /* Reset label margin */
+}
+
+.satisfaction input {
+    display: none; /* Hide the ugly radio circle */
+}
+
+.satisfaction label:hover {
+    background: #ebf5fb;
+    border-color: var(--light-blue);
+    transform: translateY(-3px);
+}
+
+/* Style for when the radio is checked */
+.satisfaction label:has(input:checked) {
+    background: #e1f0fa;
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(31, 60, 136, 0.15);
+}
+
+/* --- Textarea & Inputs --- */
+textarea {
+    width: 100%;
+    height: 120px;
+    padding: 15px;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    transition: var(--transition);
+    box-sizing: border-box;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #fdfdfd;
+}
+
+/* Checkbox alignment */
+.main-content label:last-of-type {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 25px;
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background: var(--primary);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+input[type="submit"]:hover {
+    background: #152a61;
+    box-shadow: 0 8px 20px rgba(31, 60, 136, 0.3);
+}
+
+.footer {
+  background: #1F3C88;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-text {
+  color: white;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  width: 38px;
+  height: 38px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icons img {
+  width: 18px;
+}

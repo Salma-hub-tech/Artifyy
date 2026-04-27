@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="../css/product.css">
+</head>
+
+<body>
+<nav class="navbar">
+    <img src="../image/logo.png" alt="Artify" class="logo" />
+    <ul>
+        <li><a href="homepage.html" class="nav-button">Home</a></li>
+        <li><a href="contactus.html" class="nav-button">Contact Us</a></li>
+        <li><a href="signup.html" class="nav-button">Sign Up</a></li>
+        <li><a href="login.html" class="nav-button">Login</a></li>
+        <li><a href="aboutus.html" class="nav-button">About Us</a></li>
+    </ul>
+</nav>
+
+<div id="search">
+    <form>
+        <input type="search" placeholder="Type your Product">
+        <input id="go" type="button" value="Go" onclick="searchProduct()">
+    </form>
+</div>
+
+<form id="list">
+    <label for="filter-select">Filter by</label>
+    <select id="filter-select" onchange="filterProducts()">
+        <option>Brand</option>
+        <option>Category</option>
+        <option>Price</option>
+        <option disabled>None</option>
+    </select>
+</form>
+
+<div class="products-section">
+<div class="container">
+
+<!-- 1 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/acryliccolour.jpeg" alt="Acrylic Colour">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Acrylic Colour</p>
+        <del>250</del>
+        <span>195 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 2 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/oilpaints.jpeg" alt="Oil Paints">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Oil Paints</p>
+        <del>300</del>
+        <span>265 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 3 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/paintbrushes.jpeg" alt="Paint Brushes">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Paint Brushes</p>
+        <del>445</del>
+        <span>250 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 4 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/watercolour.jpeg" alt="Water Colour">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Water Colour</p>
+        <del>1450</del>
+        <span>1000 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 5 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/whitepencils.jpeg" alt="White Pencils">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>White Pencils</p>
+        <del>200</del>
+        <span>150 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 6 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/polychromos.jpeg" alt="Poly Chromos">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Poly Chromos</p>
+        <del>3075</del>
+        <span>2935 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 7 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/eraser.jpeg" alt="Eraser">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Eraser</p>
+        <del>44.5</del>
+        <span>35 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 8 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/graphotecrayon.jpeg" alt="Graphote Crayon">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Graphote Crayon</p>
+        <del>1425</del>
+        <span>1300 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 9 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/canvas.jpeg" alt="Canvas">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Canvas</p>
+        <del>100</del>
+        <span>50 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+<!-- 10 -->
+<div class="item" onmouseover="hoverProduct(this)" onmouseout="leaveProduct(this)">
+    <div class="producttop">
+        <img src="../image/palete.jpeg" alt="Palette">
+        <p class="Sale">Sale</p>
+    </div>
+    <div class="product-bottom">
+        <p>Palette</p>
+        <del>90</del>
+        <span>50 EGP</span>
+        <button class="add-to-cart" onclick="addToCart()">Add to Cart</button>
+    </div>
+</div>
+
+</div>
+</div>
+
+<footer class="footer">
+    <p class="footer-text">
+    © 2025 Artify. All rights reserved.
+  </p>
+
+  <section class="social-icons">
+    <a href="#" aria-label="Google">
+      <img src="https://imagepng.org/wp-content/uploads/2019/08/google-icon.png"     alt="Google logo: colorful letter G with red, yellow, green, and blue segments arranged in a circle"
+/>
+    </a>
+    <a href="#" aria-label="Facebook">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png"     alt="Facebook logo: blue letter F within a circular background"
+/>
+    </a>
+    <a href="#" aria-label="Apple">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"     alt="Apple logo: simple apple shape with a bite taken out"
+/>
+    </a>
+  </section>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

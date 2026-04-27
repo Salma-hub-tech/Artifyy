@@ -1,0 +1,181 @@
+:root {
+    --primary: #1F3C88;
+    --primary-dark: #152a61;
+    --accent: #D89A02;
+    --bg-light: rgba(244, 247, 246, 0.95); /* Added slight transparency */
+    --white: #ffffff;
+    --text-dark: #333;
+    --border: #e0e0e0;
+    /* Fixed the missing transition variable */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif; /* More modern font stack */
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../image/image.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Parallax effect */
+    min-height: 100vh;
+}
+
+/* --- Navbar (Glassmorphism Light) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary);
+    padding: 12px 8%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+    transition: var(--transition);
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.navbar ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-button {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 8px 20px;
+    border-radius: 50px;
+    transition: var(--transition);
+}
+
+.navbar .nav-button:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: var(--white);
+}
+
+/* --- Form Card --- */
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    font-family: 'Playfair Display', serif; /* Ideal for an Art brand */
+}
+
+.main-content {
+    background: var(--bg-light);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto 50px;
+    padding: 40px;
+    border-radius: 20px; /* Softer corners */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    color: var(--text-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    padding: 14px;
+    margin-bottom: 24px;
+    border: 2px solid transparent; /* Use invisible border to prevent jumping on focus */
+    background: #fff;
+    border-bottom: 2px solid var(--border);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input:focus {
+    outline: none;
+    border-bottom-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 5px 15px rgba(31, 60, 136, 0.05);
+}
+
+/* --- Primary Button --- */
+input[type="submit"] {
+    background-color: var(--primary);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(31, 60, 136, 0.3);
+}
+
+input[type="submit"]:active {
+    transform: translateY(-1px);
+}
+
+/* --- Footer Link --- */
+p {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--white);
+}
+
+p a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 2px;
+}
+
+p a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--accent);
+    transition: var(--transition);
+}
+
+p a:hover::after {
+    width: 100%;
+}

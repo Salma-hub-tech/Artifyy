@@ -1,0 +1,126 @@
+:root {
+    --primary: #1F3C88;
+    --primary-dark: #152a61;
+    --accent: #D89A02;
+    --bg-light: rgba(244, 247, 246, 0.95); /* Added slight transparency */
+    --white: #ffffff;
+    --text-dark: #333;
+    --border: #e0e0e0;
+    /* Fixed the missing transition variable */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  margin: 0;  
+  font-family: Arial, sans-serif;
+ background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../image/image.webp');
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary);
+    padding: 10px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  width: 70px;   
+  height: auto;   
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar .nav-button {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 50px; /* Rounded pill shape */
+  transition: var(--transition);
+}
+
+.navbar .nav-button:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: var(--white);
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    font-family: 'Playfair Display', serif; /* Ideal for an Art brand */
+}
+
+.main-content {
+    background: var(--bg-light);
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    backdrop-filter: blur(10px); /* Frosted glass effect */
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto 50px;
+    padding: 40px;
+    border-radius: 20px; /* Softer corners */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    color: var(--text-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input[type="submit"] {
+    background-color: var(--primary);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(31, 60, 136, 0.3);
+}
+
+input[type="submit"]:active {
+    transform: translateY(-1px);
+}
